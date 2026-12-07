@@ -3,7 +3,7 @@
 - **Sinh viên** Hồ Nguyễn Minh Sang · L3B · 2A202603905
 - **Đường** LogiX · **Model** `Qwen/Qwen3-0.6B` · **Máy train** Modal NVIDIA H100 80 GB, bf16 · **Adapter** live
 - **Repo** `K5-L3B-Track3-Day21-HoNguyenMinhSang-2A202603905-LoRASFT` · **Đóng góp** xem `TEAM.md`
-- **Artifact** [Adapter LoRA (ZIP)](https://drive.google.com/file/d/16b9YQZ3G3HGjTfdHUXVTFpzb9MuCnSq7/view?usp=sharing) · GGUF Q8_0 đang chuyển sang Drive.
+- **Artifact** [Adapter LoRA (ZIP)](https://drive.google.com/file/d/16b9YQZ3G3HGjTfdHUXVTFpzb9MuCnSq7/view?usp=sharing) · [GGUF Q8_0](https://drive.google.com/file/d/1BkPW2Ss_mOJbPVgh9_Plt5TPGZbV4o7X/view) · [GGUF Q4_K_M](https://drive.google.com/file/d/1R-d36lVpzLzLLcna4S1jFbzyJNNVBnyM/view) · [Thư mục Drive](https://drive.google.com/drive/folders/1swWJYrP-n4rbRFFxyAqfebrKvERvDbDo).
 - **Công cụ AI đã dùng** ChatGPT (Codex).
 
 ## 1 · Mask audit
