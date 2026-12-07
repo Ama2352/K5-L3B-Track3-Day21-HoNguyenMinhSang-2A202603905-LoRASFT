@@ -1,34 +1,26 @@
-# LAB 21 · Báo cáo (1 trang)
+# LAB 21 · Báo cáo
 
-Nhóm: [điền tên thành viên] · Máy: [điền: Colab T4 / GPU / Mac / CPU] · Adapter: [điền: live do nhóm train / recorded của GV]
-Đường: [điền: LogiX / tự do: dữ liệu của nhóm, benchmark của nhóm, hay cả hai] · Model: [điền: Qwen3-0.6B hoặc model nhóm chọn]
-Repo: [điền tên repo theo SUBMISSION.md] · Thành viên và đóng góp: xem `TEAM.md`
-Link adapter / GGUF: [điền link HF hoặc Drive] · Công cụ AI đã dùng: [điền, hoặc "không"]
+- **Sinh viên** Hồ Nguyễn Minh Sang · L3B · 2A202603905
+- **Đường** LogiX · **Model** `Qwen/Qwen3-0.6B` · **Môi trường đã thử** terminal Windows của Codex
+- **Repo** `K5-L3B-Track3-Day21-HoNguyenMinhSang-2A202603905-LoRASFT` · **Đóng góp** xem `TEAM.md`
+- **Adapter và GGUF** Chưa có artifact để chia sẻ. **Công cụ AI đã dùng** ChatGPT (Codex).
 
 ## 1 · Mask audit
-[viết 2–3 câu: phần nào được tính loss, phần nào bị loại, vì sao]
+
+CP1 dừng ở bước nạp tokenizer. Terminal không kết nối được Hugging Face và cache local thiếu tokenizer Qwen. Chưa có file audit để ghi nhận xét trên output thực tế.
 
 ## 2 · Train
-Config: [điền r, α, target modules, lr, epochs] · rows: [số] · thời gian: [số] phút.
-[viết 1–2 câu: loss nói gì, và vì sao không dùng nó để kết luận]
 
-## 3 · Base vs adapted trên cùng dev task / benchmark item IDs (k = [số])
+Đã chạy bộ lọc verdict, khử trùng và kiểm tra các dòng tạo từ trajectory chỉ dùng `task_id` thuộc tập train. Smoke run dừng khi import `torch`, trước khi bắt đầu huấn luyện. Cấu hình dự kiến là tool-call, LoRA `r=16`, `α=32`, `all-linear`, `lr=2e-4`, 1 epoch. Số dòng đã train, thời gian và loss chưa có phép đo.
 
-| | prompt | pass^k | tokens / solved |
-|---|---|---|---|
-| base (prompt tốt nhất) | [điền mode] | [số] | [số] |
-| adapted | zero | [số] | [số] |
-| regression: contract còn lại | base → adapted | [số] → [số] | |
+## 3 · Base vs adapted
 
-Kết luận: [viết: train có thắng prompt mạnh nhất không, trên contract nào, đổi lại cái gì]
+Chưa có adapter và weights để chạy base zero/few, adapted zero hoặc regression SQL. Chưa có `pass^k` hay số token trên mỗi lượt giải được.
 
 ## 4 · Export
-| file | MB | pass^k |
-|---|---|---|
-| trước export (HF) | — | [số] |
-| [điền file] | [số] | [số] |
 
-[viết 1–2 câu: export có làm mất gì không? template có nằm trong GGUF không?]
+Round-trip GGUF chờ adapter và kết quả adapted trước export trên cùng bộ dev task. Chưa có kích thước file, điểm sau export hoặc kết quả kiểm tra chat template trong GGUF.
 
-## 5 · Điều chúng tôi chưa chắc
-[viết: giới hạn của phép đo: số task, k, một seed, máy khác nhau …]
+## 5 · Điều chưa chắc
+
+Kiểm tra dữ liệu offline chỉ xác nhận bộ lọc verdict và việc giữ task dev ngoài train. Chưa có kết quả thực nghiệm để kết luận LoRA ảnh hưởng thế nào đến tool-call, SQL hoặc hành vi sau lượng tử hoá.

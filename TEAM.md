@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Hình thức: Cá nhân · Lớp: L3B · Repo: `K5-L3B-Track3-Day21-HoNguyenMinhSang-2A202603905-LoRASFT`
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Hồ Nguyễn Minh Sang | 2A202603905 | Thực hiện bài cá nhân | Chưa xác nhận |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## HoNguyenMinhSang-2A202603905
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: Đã thử chạy CP1 và kiểm tra bộ lọc dữ liệu của CP2. Cả hai checkpoint còn chờ môi trường chạy model.
+- Đã làm gì: Chuẩn bị hồ sơ nộp cá nhân và ghi lại lỗi khi tải tokenizer. Trạng thái các phép đo nằm trong `submission/REPORT.md`.
+- Đóng góp trong nhóm: 100%.
