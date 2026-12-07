@@ -4,7 +4,7 @@ Hình thức: Cá nhân · Lớp: L3B · Repo: `K5-L3B-Track3-Day21-HoNguyenMinh
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Hồ Nguyễn Minh Sang | 2A202603905 | Thực hiện bài cá nhân | Chưa xác nhận |
+| 1 | Hồ Nguyễn Minh Sang | 2A202603905 | Thực hiện bài cá nhân | Đã nộp |
 
 # Cá nhân
 

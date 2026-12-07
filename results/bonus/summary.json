@@ -1,0 +1,309 @@
+{
+ "k": 3,
+ "n_dev_tasks_per_contract": 60,
+ "base": {
+  "tool-few": {
+   "pass_k": 0.2667,
+   "pass1": 0.3,
+   "tok_per_solved": 13205
+  },
+  "tool-zero": {
+   "pass_k": 0.1,
+   "pass1": 0.1333,
+   "tok_per_solved": 12964
+  },
+  "sql-few": {
+   "pass_k": 0.1333,
+   "pass1": 0.2556,
+   "tok_per_solved": 1973
+  },
+  "sql-zero": {
+   "pass_k": 0.0,
+   "pass1": 0.0,
+   "tok_per_solved": null
+  },
+  "orders-zero": {
+   "pass_k": 0.0667,
+   "pass1": 0.1389
+  }
+ },
+ "adapters": {
+  "ctrl": {
+   "trainable_params": 10092544,
+   "train_s": 205.6,
+   "final_loss": 0.0065,
+   "config": {
+    "r": 16,
+    "alpha": 32,
+    "lr": 0.0002,
+    "target_modules": "all-linear",
+    "contracts": [
+     "tool"
+    ]
+   },
+   "tool60": {
+    "pass_k": 0.9667,
+    "pass1": 0.9833,
+    "tok_per_solved": 3410
+   },
+   "tool20": {
+    "pass_k": 0.95,
+    "pass1": 0.9667,
+    "tok_per_solved": 3025
+   },
+   "sql_few60": {
+    "pass_k": 0.3333,
+    "pass1": 0.3833,
+    "tok_per_solved": 1330
+   },
+   "sql_zero60": {
+    "pass_k": 0.0,
+    "pass1": 0.0,
+    "tok_per_solved": null
+   },
+   "orders60": {
+    "pass_k": 0.0,
+    "pass1": 0.0722
+   },
+   "tool_format": 1.0
+  },
+  "r4": {
+   "trainable_params": 2523136,
+   "train_s": 169.6,
+   "final_loss": 0.0047,
+   "config": {
+    "r": 4,
+    "alpha": 8,
+    "lr": 0.0002,
+    "target_modules": "all-linear",
+    "contracts": [
+     "tool"
+    ]
+   },
+   "tool60": {
+    "pass_k": 0.8167,
+    "pass1": 0.9,
+    "tok_per_solved": 3693
+   },
+   "tool20": {
+    "pass_k": 0.95,
+    "pass1": 0.9833,
+    "tok_per_solved": 3104
+   },
+   "sql_few60": {
+    "pass_k": 0.15,
+    "pass1": 0.2611,
+    "tok_per_solved": 1951
+   },
+   "sql_zero60": {
+    "pass_k": 0.0,
+    "pass1": 0.0,
+    "tok_per_solved": null
+   },
+   "orders60": {
+    "pass_k": 0.1,
+    "pass1": 0.1611
+   },
+   "tool_format": 1.0
+  },
+  "r64": {
+   "trainable_params": 40370176,
+   "train_s": 231.0,
+   "final_loss": 0.0048,
+   "config": {
+    "r": 64,
+    "alpha": 128,
+    "lr": 0.0002,
+    "target_modules": "all-linear",
+    "contracts": [
+     "tool"
+    ]
+   },
+   "tool60": {
+    "pass_k": 0.8833,
+    "pass1": 0.8889,
+    "tok_per_solved": 3679
+   },
+   "tool20": {
+    "pass_k": 0.95,
+    "pass1": 0.9667,
+    "tok_per_solved": 3024
+   },
+   "sql_few60": {
+    "pass_k": 0.4833,
+    "pass1": 0.5222,
+    "tok_per_solved": 979
+   },
+   "sql_zero60": {
+    "pass_k": 0.0167,
+    "pass1": 0.0333,
+    "tok_per_solved": 8954
+   },
+   "orders60": {
+    "pass_k": 0.0,
+    "pass1": 0.0056
+   },
+   "tool_format": 1.0
+  },
+  "lr5e-5": {
+   "trainable_params": 10092544,
+   "train_s": 172.0,
+   "final_loss": 0.0043,
+   "config": {
+    "r": 16,
+    "alpha": 32,
+    "lr": 5e-05,
+    "target_modules": "all-linear",
+    "contracts": [
+     "tool"
+    ]
+   },
+   "tool60": {
+    "pass_k": 0.9,
+    "pass1": 0.9389,
+    "tok_per_solved": 3560
+   },
+   "tool20": {
+    "pass_k": 0.9,
+    "pass1": 0.95,
+    "tok_per_solved": 3168
+   },
+   "sql_few60": {
+    "pass_k": 0.05,
+    "pass1": 0.2056,
+    "tok_per_solved": 2472
+   },
+   "sql_zero60": {
+    "pass_k": 0.0,
+    "pass1": 0.0,
+    "tok_per_solved": null
+   },
+   "orders60": {
+    "pass_k": 0.05,
+    "pass1": 0.1444
+   },
+   "tool_format": 1.0
+  },
+  "lr5e-4": {
+   "trainable_params": 10092544,
+   "train_s": 268.3,
+   "final_loss": 0.0045,
+   "config": {
+    "r": 16,
+    "alpha": 32,
+    "lr": 0.0005,
+    "target_modules": "all-linear",
+    "contracts": [
+     "tool"
+    ]
+   },
+   "tool60": {
+    "pass_k": 0.9,
+    "pass1": 0.9611,
+    "tok_per_solved": 3510
+   },
+   "tool20": {
+    "pass_k": 0.95,
+    "pass1": 0.9667,
+    "tok_per_solved": 3157
+   },
+   "sql_few60": {
+    "pass_k": 0.1833,
+    "pass1": 0.2167,
+    "tok_per_solved": 2350
+   },
+   "sql_zero60": {
+    "pass_k": 0.0,
+    "pass1": 0.0111,
+    "tok_per_solved": 26640
+   },
+   "orders60": {
+    "pass_k": 0.0,
+    "pass1": 0.0222
+   },
+   "tool_format": 1.0
+  },
+  "qv-r70": {
+   "trainable_params": 10035200,
+   "train_s": 201.2,
+   "final_loss": 0.0034,
+   "config": {
+    "r": 70,
+    "alpha": 140,
+    "lr": 0.0002,
+    "target_modules": [
+     "q_proj",
+     "v_proj"
+    ],
+    "contracts": [
+     "tool"
+    ]
+   },
+   "tool60": {
+    "pass_k": 0.9,
+    "pass1": 0.9556,
+    "tok_per_solved": 3499
+   },
+   "tool20": {
+    "pass_k": 0.95,
+    "pass1": 0.9667,
+    "tok_per_solved": 3157
+   },
+   "sql_few60": {
+    "pass_k": 0.3333,
+    "pass1": 0.3889,
+    "tok_per_solved": 1323
+   },
+   "sql_zero60": {
+    "pass_k": 0.0167,
+    "pass1": 0.0167,
+    "tok_per_solved": 17861
+   },
+   "orders60": {
+    "pass_k": 0.0,
+    "pass1": 0.0389
+   },
+   "tool_format": 1.0
+  },
+  "both": {
+   "trainable_params": 10092544,
+   "train_s": 351.2,
+   "final_loss": 0.0018,
+   "config": {
+    "r": 16,
+    "alpha": 32,
+    "lr": 0.0002,
+    "target_modules": "all-linear",
+    "contracts": [
+     "tool",
+     "sql"
+    ]
+   },
+   "tool60": {
+    "pass_k": 0.85,
+    "pass1": 0.9111,
+    "tok_per_solved": 3762
+   },
+   "tool20": {
+    "pass_k": 0.9,
+    "pass1": 0.9667,
+    "tok_per_solved": 3109
+   },
+   "sql_few60": {
+    "pass_k": 0.8,
+    "pass1": 0.85,
+    "tok_per_solved": 597
+   },
+   "sql_zero60": {
+    "pass_k": 0.95,
+    "pass1": 0.9611,
+    "tok_per_solved": 302
+   },
+   "orders60": {
+    "pass_k": 0.0333,
+    "pass1": 0.0778
+   },
+   "tool_format": 1.0
+  }
+ }
+}
