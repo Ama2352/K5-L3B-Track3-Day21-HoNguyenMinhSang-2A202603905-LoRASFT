@@ -10,6 +10,6 @@ Hình thức: Cá nhân · Lớp: L3B · Repo: `K5-L3B-Track3-Day21-HoNguyenMinh
 
 ## HoNguyenMinhSang-2A202603905
 
-- Checkpoint đã làm: CP1, CP2 và CP3.
-- Đã làm gì: Kiểm tra mask và split held-out rồi huấn luyện adapter LoRA trên H100. So sánh base và adapted trên cùng task IDs, kèm regression SQL.
+- Checkpoint đã làm: CP1, CP2, CP3 và CP4.
+- Đã làm gì: Kiểm tra mask và split held-out rồi huấn luyện adapter LoRA trên H100. So sánh base với adapted, kiểm tra regression SQL và chạy lại các bản GGUF trên cùng lát dev tool-call.
 - Đóng góp trong nhóm: 100%.

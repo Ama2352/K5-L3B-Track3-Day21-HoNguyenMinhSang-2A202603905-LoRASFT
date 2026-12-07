@@ -3,7 +3,7 @@
 - **Sinh viên** Hồ Nguyễn Minh Sang · L3B · 2A202603905
 - **Đường** LogiX · **Model** `Qwen/Qwen3-0.6B` · **Máy train** Modal NVIDIA H100 80 GB, bf16 · **Adapter** live
 - **Repo** `K5-L3B-Track3-Day21-HoNguyenMinhSang-2A202603905-LoRASFT` · **Đóng góp** xem `TEAM.md`
-- **Artifact** [Adapter LoRA (ZIP)](https://drive.google.com/file/d/16b9YQZ3G3HGjTfdHUXVTFpzb9MuCnSq7/view?usp=drivesdk) · GGUF đang chạy round-trip.
+- **Artifact** [Adapter LoRA (ZIP)](https://drive.google.com/file/d/16b9YQZ3G3HGjTfdHUXVTFpzb9MuCnSq7/view?usp=sharing) · GGUF Q8_0 đang chuyển sang Drive.
 - **Công cụ AI đã dùng** ChatGPT (Codex).
 
 ## 1 · Mask audit
@@ -26,7 +26,14 @@ Tất cả run đều mang nhãn `live`. Base zero-shot đạt 0.20 nên baselin
 
 ## 4 · Export
 
-Round-trip GGUF chờ adapter và kết quả adapted trước export trên cùng bộ dev task. Chưa có kích thước file, điểm sau export hoặc kết quả kiểm tra chat template trong GGUF.
+| File | MB | pass^k |
+|---|---:|---:|
+| Adapted HF trước export | — | 1.00 |
+| `n21-f16.gguf` | 1.198,2 | 1.00 |
+| `n21-Q8_0.gguf` | 639,4 | 1.00 |
+| `n21-Q4_K_M.gguf` | 396,7 | 0.90 |
+
+Round-trip dùng `llama.cpp` b12977 với chat template trong GGUF, trên cùng 20 task tool-call và `k=3`. F16 và Q8_0 giữ nguyên điểm. Q4_K_M giảm 0.10, vì vậy Q8_0 là bản GGUF dùng để nộp.
 
 ## 5 · Điều chưa chắc
 
