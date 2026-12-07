@@ -1,18 +1,8 @@
-# Data card · chỉ cho đường tự do
+# Data card
 
-Nhóm đi đường LogiX thì bỏ qua file này. Viết ngắn, mỗi ô 1–3 câu.
+Bài này đi **đường LogiX** nên không có dữ liệu hay benchmark riêng của nhóm; file này chỉ ghi để người chấm khỏi tìm.
 
-## Dữ liệu train
-- Nguồn: [điền: tự viết / trajectory N19 của nhóm / dataset công khai (link) / sinh bằng model nào]
-- License, quyền dùng: [điền: license, hoặc vì sao nhóm được phép dùng]
-- Số example → số row: [số] → [số] · token p50 / p95: [số] / [số] · share được tính loss: [số]
-- Đã làm sạch gì, bỏ gì, vì sao: [viết]
-
-## Benchmark
-- Đo cái gì, vì sao quan trọng với nhóm: [viết]
-- Nguồn và số item: [điền] · scorer: [điền] · ngưỡng PASS: [điền]
-- Vì sao benchmark là held-out: [viết: tách theo group nào, overlap exact / near / group = [số] / [số] / [số]]
-- Scorer có thể sai ở đâu (đúng mà bị chấm sai, sai mà vẫn qua): [viết]
-
-## Regression
-- Đo thứ gì không được train: [điền: LogiX SQL / benchmark khác / không có, và vì sao]
+- **Dữ liệu train:** `data/trajectories.jsonl` (pool N19 của lab, synthetic, LogiX-VN là công ty hư cấu). Số dòng, số token và cách lọc/tách theo `task_id` ghi ở `submission/REPORT.md` §2 và `results/train.json`.
+- **Benchmark:** 60 task dev mỗi contract trong `data/tasks.jsonl`; bài chính dùng 20 task đầu, bonus dùng cả 60.
+- **Ngoại lệ:** bonus §6 dùng thêm 60 item trích đơn hàng sinh bằng `examples/free/make_orders.py` (seed 777, synthetic, không có dữ liệu thật) làm benchmark không train cho thí nghiệm hai contract.
+- **Regression:** LogiX SQL (few-shot) cho bài chính; xem REPORT §3 và §6.
