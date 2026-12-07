@@ -1,7 +1,7 @@
 # LAB 21 · Báo cáo
 
 - **Sinh viên** Hồ Nguyễn Minh Sang · L3B · 2A202603905
-- **Đường** LogiX · **Model** `Qwen/Qwen3-0.6B` · **Môi trường đã thử** terminal Windows của Codex
+- **Đường** LogiX · **Model** `Qwen/Qwen3-0.6B` · **Máy train** Modal NVIDIA H100 80 GB, bf16 · **Adapter** live
 - **Repo** `K5-L3B-Track3-Day21-HoNguyenMinhSang-2A202603905-LoRASFT` · **Đóng góp** xem `TEAM.md`
 - **Adapter và GGUF** Chưa có artifact để chia sẻ. **Công cụ AI đã dùng** ChatGPT (Codex).
 
@@ -11,7 +11,7 @@
 
 ## 2 · Train
 
-Đã chạy bộ lọc verdict, khử trùng và kiểm tra các dòng tạo từ trajectory chỉ dùng `task_id` thuộc tập train. Smoke run dừng khi import `torch`, trước khi bắt đầu huấn luyện. Cấu hình dự kiến là tool-call, LoRA `r=16`, `α=32`, `all-linear`, `lr=2e-4`, 1 epoch. Số dòng đã train, thời gian và loss chưa có phép đo.
+Pool được lọc theo verdict PASS, khử trùng và tách thành một dòng cho mỗi quyết định. Kiểm tra theo `task_id` xác nhận các dòng huấn luyện chỉ lấy từ tập train. Sau smoke test, LoRA chạy 1 epoch trên 1.040 dòng tool-call trong 158 giây với `r=16`, `α=32`, `all-linear`, `lr=2e-4`, batch hiệu dụng 8. Loss ghi nhận từ 0.6794 ở bước 5 xuống 0.0035 ở bước 130. Kết quả này đo mức khớp trên dữ liệu train. Độ tin cậy trên dev được đo ở CP3.
 
 ## 3 · Base vs adapted
 

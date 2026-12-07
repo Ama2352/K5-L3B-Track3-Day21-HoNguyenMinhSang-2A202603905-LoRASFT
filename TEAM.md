@@ -10,6 +10,6 @@ Hình thức: Cá nhân · Lớp: L3B · Repo: `K5-L3B-Track3-Day21-HoNguyenMinh
 
 ## HoNguyenMinhSang-2A202603905
 
-- Checkpoint đã làm: Đã chạy mask audit CP1 và kiểm tra bộ lọc dữ liệu của CP2.
-- Đã làm gì: Lưu bằng chứng CP1 và kiểm tra rằng các dòng huấn luyện chỉ lấy từ tập train. Trạng thái các phép đo nằm trong `submission/REPORT.md`.
+- Checkpoint đã làm: CP1 và CP2.
+- Đã làm gì: Kiểm tra mask và split held-out. Hoàn thành smoke test và train adapter LoRA trên H100, sau đó lưu cấu hình và số liệu trong `results/train.json`.
 - Đóng góp trong nhóm: 100%.
