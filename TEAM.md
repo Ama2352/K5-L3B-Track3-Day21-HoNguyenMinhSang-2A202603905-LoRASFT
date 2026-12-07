@@ -10,6 +10,6 @@ Hình thức: Cá nhân · Lớp: L3B · Repo: `K5-L3B-Track3-Day21-HoNguyenMinh
 
 ## HoNguyenMinhSang-2A202603905
 
-- Checkpoint đã làm: Đã thử chạy CP1 và kiểm tra bộ lọc dữ liệu của CP2. Cả hai checkpoint còn chờ môi trường chạy model.
-- Đã làm gì: Chuẩn bị hồ sơ nộp cá nhân và ghi lại lỗi khi tải tokenizer. Trạng thái các phép đo nằm trong `submission/REPORT.md`.
+- Checkpoint đã làm: Đã chạy mask audit CP1 và kiểm tra bộ lọc dữ liệu của CP2.
+- Đã làm gì: Lưu bằng chứng CP1 và kiểm tra rằng các dòng huấn luyện chỉ lấy từ tập train. Trạng thái các phép đo nằm trong `submission/REPORT.md`.
 - Đóng góp trong nhóm: 100%.

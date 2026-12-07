@@ -7,7 +7,7 @@
 
 ## 1 · Mask audit
 
-CP1 dừng ở bước nạp tokenizer. Terminal không kết nối được Hugging Face và cache local thiếu tokenizer Qwen. Chưa có file audit để ghi nhận xét trên output thực tế.
+Ở lượt đổi xe của task `A-0002`, mask `decision` tính loss trên lệnh `assign_vehicle` và token kết thúc, tổng cộng 37/1.194 token. Kết quả tool được giữ làm context và prompt inference khớp prefix huấn luyện. Chạy đối chiếu với `everything` cho thấy mode này tính loss cả trên kết quả tool. Bằng chứng nằm trong `results/mask_audit.json`.
 
 ## 2 · Train
 
