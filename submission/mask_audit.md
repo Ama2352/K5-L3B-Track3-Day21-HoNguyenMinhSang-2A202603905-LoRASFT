@@ -1,4 +1,3 @@
-<!-- auto --> (bước 1 tự sinh file này; viết phần nhận xét của bạn ở cuối rồi xoá dòng auto)
 # Mask audit · A-0002 · decision 3/4
 
 Người dùng: Lo lx-0260 bi tre, doi sang xe khac phu hop giup toi.
@@ -41,4 +40,4 @@ Người dùng: Lo lx-0260 bi tre, doi sang xe khac phu hop giup toi.
 
 ## Nhận xét của bạn
 
-<!-- 3–5 câu: phần nào bị loại, vì sao tool result không được tính loss, điều gì xảy ra nếu dùng mode "everything". -->
+Ở lượt đổi xe, mask `decision` chỉ tính loss trên lời gọi `assign_vehicle` và token kết thúc, tổng cộng 37/1.194 token. Danh sách xe là dữ liệu do tool trả về để model dựa vào khi chọn xe, nên nó được giữ làm context. Chế độ `everything` tính loss cả trên danh sách đó, khiến model phải học sinh lại dữ liệu do tool cung cấp. Khi tách mỗi quyết định thành một dòng, prompt inference khớp với phần đầu của dòng train. Render nguyên trajectory thì chỉ 1/4 lượt khớp.
