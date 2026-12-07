@@ -3,7 +3,8 @@
 - **Sinh viên** Hồ Nguyễn Minh Sang · L3B · 2A202603905
 - **Đường** LogiX · **Model** `Qwen/Qwen3-0.6B` · **Máy train** Modal NVIDIA H100 80 GB, bf16 · **Adapter** live
 - **Repo** `K5-L3B-Track3-Day21-HoNguyenMinhSang-2A202603905-LoRASFT` · **Đóng góp** xem `TEAM.md`
-- **Adapter và GGUF** Chưa có artifact để chia sẻ. **Công cụ AI đã dùng** ChatGPT (Codex).
+- **Artifact** [Adapter LoRA (ZIP)](https://drive.google.com/file/d/16b9YQZ3G3HGjTfdHUXVTFpzb9MuCnSq7/view?usp=drivesdk) · GGUF đang chạy round-trip.
+- **Công cụ AI đã dùng** ChatGPT (Codex).
 
 ## 1 · Mask audit
 
@@ -13,9 +14,15 @@
 
 Pool được lọc theo verdict PASS, khử trùng và tách thành một dòng cho mỗi quyết định. Kiểm tra theo `task_id` xác nhận các dòng huấn luyện chỉ lấy từ tập train. Sau smoke test, LoRA chạy 1 epoch trên 1.040 dòng tool-call trong 158 giây với `r=16`, `α=32`, `all-linear`, `lr=2e-4`, batch hiệu dụng 8. Loss ghi nhận từ 0.6794 ở bước 5 xuống 0.0035 ở bước 130. Kết quả này đo mức khớp trên dữ liệu train. Độ tin cậy trên dev được đo ở CP3.
 
-## 3 · Base vs adapted
+## 3 · Base vs adapted trên cùng 20 task dev mỗi contract (k = 3)
 
-Chưa có adapter và weights để chạy base zero/few, adapted zero hoặc regression SQL. Chưa có `pass^k` hay số token trên mỗi lượt giải được.
+| Run | Prompt | pass^k | Token / lượt PASS |
+|---|---|---:|---:|
+| Base tool-call tốt nhất | few | 0.35 | 9.890 |
+| Adapted tool-call | zero | 1.00 | 3.052 |
+| Regression SQL, base → adapted | few ở cả hai run | 0.15 → 0.45 | 1.679 → 1.132 |
+
+Tất cả run đều mang nhãn `live`. Base zero-shot đạt 0.20 nên baseline là few-shot. Trên lát dev này, adapter tăng độ tin cậy tool-call và giảm token trên mỗi lượt PASS. Điểm regression SQL cũng tăng dù train chỉ dùng tool-call.
 
 ## 4 · Export
 
@@ -23,4 +30,4 @@ Round-trip GGUF chờ adapter và kết quả adapted trước export trên cùn
 
 ## 5 · Điều chưa chắc
 
-Kiểm tra dữ liệu offline chỉ xác nhận bộ lọc verdict và việc giữ task dev ngoài train. Chưa có kết quả thực nghiệm để kết luận LoRA ảnh hưởng thế nào đến tool-call, SQL hoặc hành vi sau lượng tử hoá.
+Kết quả đến từ 20 task đầu của mỗi contract, một cấu hình train, một seed huấn luyện và ba lượt lấy mẫu mỗi task. Tập dev đầy đủ hoặc một lượt train khác có thể cho kết quả khác.
